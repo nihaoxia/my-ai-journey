@@ -10,6 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
+    "@elastic/elasticsearch": "^8.17.0",
     "@langchain/community": "^1.1.29",
     "@langchain/core": "^1.2.9",
     "@langchain/langgraph": "^1.4.14",

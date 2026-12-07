@@ -23,11 +23,11 @@ async function createIndex() {
       properties: {
         note_title: {
           type: 'text', analyzer: 'ik_max_word',
-          search_analyzer: 'ik_max_smart'
+          search_analyzer: 'ik_smart'
         },
         note_body: {
           type: 'text', analyzer: 'ik_max_word',
-          search_analyzer: 'ik_max_smart'
+          search_analyzer: 'ik_smart'
         },
         tags: { type: 'keyword' },
         mod: { type: 'keyword' },
