@@ -42,6 +42,7 @@ export async function augmentQuery(chatModel, query) {
   }
 }
 
+
 export function retrievalQueryString(original, augmentation) {
   return [original, ...(augmentation.queries ?? [])]
     .map(s => typeof s === "string" ? s.trim() : "")
